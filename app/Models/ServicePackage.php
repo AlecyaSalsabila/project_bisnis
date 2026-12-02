@@ -1,0 +1,23 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class ServicePackage extends Model
+{
+    protected $fillable = [
+        'name',
+        'price',
+        'description',
+        'features',
+        'duration',
+        'is_popular'
+    ];
+
+    protected $casts = [
+        'features' => 'array',
+        'price' => 'integer',
+        'is_popular' => 'boolean',
+    ];
+}
