@@ -31,7 +31,7 @@
                         @if($item->image)
                             <div class="portfolio-photo">
                                 <img
-                                    src="{{ asset('storage/'.$item->image) }}"
+                                    src="{{ asset('images/'.$item->image) }}"
                                     alt="{{ $item->title }}"
                                 >
                             </div>
