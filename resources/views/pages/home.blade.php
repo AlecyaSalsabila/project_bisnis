@@ -501,7 +501,7 @@
         @forelse($featured as $item)
             <article class="home-work-card">
                 @if($item->image)
-                    <img src="{{ asset('images/'.$item->image) }}"
+                    <img src="{{ asset('images/'.basename($item->image)) }}"
                          alt="{{ $item->title }}">
                 @else
                     <div class="home-work-placeholder">
